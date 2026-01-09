@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sematic tag</title>
+        <!-- internet CSS -->
+         <style>
+            /* type seclector */
+            /* grape seclector */
+            header ,footer {
+                background-color: darkblue;
+            }
+            li ,p {
+                color:white;
+            }
+            section {
+                background-color:skyblue;
+                height: 150px;
+
+            }
+            footer{
+                height: 50px;
+            }
+            /* p{
+                color:white;
+            } */
+         </style>
+    </head>
+    <body>
+        <!-- header -->
+        <header>
+            <!-- logo -->
+             <div>
+                <img src="" alt="">
+             </div>
+            <!-- navigation meun -->
+             <nav>
+                <ul>
+                    <li>Home</li>
+                    <li>
+                        <!-- internal link : link form a page to another website -->
+                        <a href="./about.html">About us</a>
+                    </li>
+                    <li>Services</li>
+                </ul>
+             </nav>
+            
+         </header>
+        <!-- main -->
+         <main>
+            <!-- section1 -->
+             <section>
+                <h2>This is section1</h2>
+             </section>
+            <!-- section2 -->
+             <section id = "section-2">
+                <h2>This is section2</h2>
+                <!-- external link : link to other websites or resources (have to have *target) -->
+                        <a href="https://meet.google.com/landing?pli=1" target="_blank">Google meeting</a>
+             </section>
+            <!-- section3 -->
+             <section>
+                <h2>This is section3</h2>
+             </section>
+            <!-- section4 -->
+             <section>
+                <h2>This is section4</h2>
+             </section>
+            <!-- section5 -->
+             <section>
+                <h2>This is section5</h2>
+                <!-- relative link -->
+                <a href="#section-2">back to section 2</a>
+             </section> 
+         </main>
+        <!-- footer -->
+         <footer>
+            <p>&copy; All Rights Reserved By Someone</p>
+         </footer>
+         <a href="#" target="_top">go to top </a>
+    </body>
+</html>

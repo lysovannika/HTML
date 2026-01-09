@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From</title>
+</head>
+<style>
+    /* type selector */
+    input{
+        padding: 10px;
+    }
+    div{
+        margin: 10px;
+    }
+</style>
+<body>
+    <main>
+        <form action="#">
+            <!-- for user name -->
+            <div>
+                <!-- for "" it mean u just click on the username and cursor it to the text Auto -->
+                <label for="username">Username</label>
+                <!-- and must to have id (name the same to label) -->
+                <input type="text" id = "username" placeholder="Enter username" required>
+                <!-- *reqired it mean we must to complete, if you don't complete you can't submit -->
+            </div>
+            <!-- password -->
+            <div>
+                <label for="password">Password</label>
+                <!-- placeholder is place that put something into-->
+                <input 
+                 type="password"
+                 id="password" 
+                 placeholder="Enter password"
+                 minlength="1"
+                 maxlength="2"
+                 required>
+                 <!-- min or max for define password -->
+            </div>
+            <!-- provice (select) -->
+             <div>
+                <label for="">Choose provice</label>
+                <select name="" id="">
+                    <!-- disabled it means we can not select  -->
+                    <option selected disabled>Choose province</option>
+                    <option value="1">Phnom Penh</option>
+                    <option value="2">Kompong chan</option>
+                    <option value="3">kompong thum</option>
+                </select>
+             </div>
+            <!-- email -->
+            <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter email" required>
+            </div>
+            <!-- Gender -->
+            <div>
+                <label for="gender">Gender</label>
+                <br>
+                <!-- radio we seclect only 1 -->
+                <input type="radio" id="male" name = "gender" >
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender">
+                <label for="female">Female</label>
+            </div>
+            <!-- hobby -->
+            <div>
+                <label>Hobby</label>
+                <br>
+                <input type="checkbox" id="reading" name="hobby">
+                <label for="reading">Reading</label>
+
+                <input type="checkbox" id="watching" name="hobby">
+                <label for="watching">Watching</label>
+
+                <input type="checkbox" id="singing" name="hobby">
+                <label for="singing">Singing</label>   
+            </div>
+            <!-- message(textarea) -->
+             <div>
+                <label for="feedback">Feedback our service</label>
+                <textarea name="feedback" id="feedback" cols="10" rows="4"></textarea>
+             </div>
+             <!-- file upload -->
+              <div>
+                <label for="profile">Upload Profile</label>
+                <br>
+                <!-- mutiple we can choose file more than one -->
+                <input type="file" name="profile" id="profile" multiple>
+              </div>
+            <!-- buttom submit-->
+            <div>
+                <button type="submit">Submit</button>
+            </div>
+
+        </form>
+    </main>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table</title>
+    <style>
+      /* collapse it mean make the table to have 1 line */
+      table {
+        border-collapse: collapse;
+      }
+      /* text-align make the text to center */
+      td {
+        text-align: center;
+      }
+      /* use combinator(make class) and call parent its to put style */
+      tfoot td {
+        text-align: right;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <table border="1" width="50%">
+        <!-- colgroup it mean combine style 2 group tgt-->
+        <colgroup>
+          <col span="4" bgcolor="pink" />
+        </colgroup>
+        <!-- header -->
+        <thead bgcolor="#cdcdcd">
+          <!-- Header row 1 -->
+          <tr>
+            <th rowspan="2">Name</th>
+            <th rowspan="2">ID</th>
+            <th colspan="2">Member ship</th>
+            <th rowspan="2">Balance</th>
+          </tr>
+          <!-- Header row 2 -->
+          <tr>
+            <th>Joined</th>
+            <th>Canceled</th>
+          </tr>
+        </thead>
+        <!-- boby -->
+        <tbody bgcolor="#efefef">
+          <!-- body row 1 -->
+          <tr>
+            <td>Kim Jennei</td>
+            <td>001</td>
+            <td>06/12/2012</td>
+            <td>02/12/2012</td>
+            <td>1200$</td>
+          </tr>
+          <!-- body row 2 -->
+          <tr>
+            <td>Kim Sunoo</td>
+            <td>002</td>
+            <td>04/02/2025</td>
+            <td>01/12/2025</td>
+            <td>3000$</td>
+          </tr>
+          <!-- body row 3 -->
+          <tr>
+            <td>Lee Mihoo</td>
+            <td>003</td>
+            <td>14/07/2025</td>
+            <td>07/10/2025</td>
+            <td>5000$</td>
+          </tr>
+        </tbody>
+        <!-- foot -->
+        <tfoot bgcolor="#8c8987">
+          <tr>
+            <td colspan="4">Total Balance</td>
+            <td>9200$</td>
+          </tr>
+        </tfoot>
+      </table>
+    </main>
+  </body>
+</html>
